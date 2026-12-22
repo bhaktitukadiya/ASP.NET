@@ -1,0 +1,183 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="Student_Management.Main" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+
+
+     <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+      <!-- Custom CSS -->
+    <style>
+
+        body{
+            background:#f5f6fa;
+        }
+
+        .hero{
+            background:linear-gradient(135deg,#593196,#e83e8c);
+            border-radius:20px;
+        }
+                /* Service Cards */
+        .service-card{
+            border: none;
+            border-radius:20px;
+            transition:0.4s;
+            cursor:pointer;
+            overflow:hidden;
+        }
+
+        .service-card:hover{
+            transform:translateY(-12px);
+            box-shadow:0px 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .service-icon{
+            font-size:55px;
+            color:#593196;
+        }
+
+        .service-card .btn{
+            border-radius:30px;
+        }
+
+        .service-card{
+            transition:.3s;
+            border:none;
+            border-radius:15px;
+        }
+
+        .service-card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 15px 30px rgba(0,0,0,.2);
+        }
+
+        .stat-card{
+            border:none;
+            border-radius:15px;
+            transition:0.3s;
+            cursor:pointer;
+        }
+
+        .stat-card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 15px 30px rgba(0,0,0,.2);
+        }
+
+        .icon{
+            font-size:55px;
+            color:#593196;
+        }
+
+    </style>
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <form id="form1" runat="server">
+        
+                <nav class="navbar navbar-expand-lg navbar-dark " style="background:rgb(63, 46, 92);">
+                    <div class="container">
+
+                        <a class="navbar-brand" href="Home.aspx">
+                            Student Management
+                        </a>
+
+                        <button class="navbar-toggler" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav">
+
+                            <span class="navbar-toggler-icon"></span>
+
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarNav">
+
+                            <ul class="navbar-nav ms-auto">
+
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="Home.aspx">Home</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="About.aspx">About</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="Student.aspx">Students</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="Contact.aspx">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+         <div class="container mt-4">
+
+              <main class="container mt-4 flex-grow-1">
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+
+                  </main>
+        </div>
+                        <footer class="text-white mt-5 py-4 " style="background:rgb(63, 46, 92);">
+                    <div class="container">
+
+                        <div class="row">
+
+                            <!-- Website Info -->
+                            <div class="col-md-4">
+                                <h5>Student Management</h5>
+                                <p>
+                                    A simple Student Management System developed using
+                                    ASP.NET Web Forms and Bootstrap.
+                                </p>
+                            </div>
+
+                            <!-- Quick Links -->
+                            <div class="col-md-4">
+                                <h5>Quick Links</h5>
+
+                                <ul class="list-unstyled">
+                                    <li><a href="Home.aspx" class="text-white text-decoration-none">Home</a></li>
+                                    <li><a href="About.aspx" class="text-white text-decoration-none">About</a></li>
+                                    <li><a href="Student.aspx" class="text-white text-decoration-none">Students</a></li>
+                                    <li><a href="Contact.aspx" class="text-white text-decoration-none">Contact</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Contact -->
+                            <div class="col-md-4">
+                                <h5>Contact</h5>
+
+                                <p>Email: info@student.com</p>
+                                <p>Phone: +91 98765 43210</p>
+                                <p>Porbandar, Gujarat</p>
+                            </div>
+
+                        </div>
+
+                        <hr class="border-light">
+
+                        <div class="text-center">
+                            © 2026 Student Management System | All Rights Reserved
+                        </div>
+
+                    </div>
+                </footer>
+    </form>
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|d:\\bca\\sem-5\\asp.net\\practical\\unit1\\assignment1\\assignment1\\16_customvalidator.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:16_customvalidator.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\16_CustomValidator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:16_CustomValidator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\17_ValidationSummary.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:17_ValidationSummary.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\18_StudentRegistrationForm.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:18_StudentRegistrationForm.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\5_RadioButton.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:5_RadioButton.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\5_RadioButton.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:5_RadioButton.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\4_CheckBoxAndCheckBoxList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:4_CheckBoxAndCheckBoxList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\4_CheckBoxAndCheckBoxList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:4_CheckBoxAndCheckBoxList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\13_RangeValidator.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:13_RangeValidator.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\13_RangeValidator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:13_RangeValidator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\12_RequiredFieldValidator.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:12_RequiredFieldValidator.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\12_RequiredFieldValidator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:12_RequiredFieldValidator.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\11_ImageMapControl.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:11_ImageMapControl.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\10_WizardControl.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:10_WizardControl.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\10_WizardControl.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{05F7854E-22C4-48EB-AD31-81FEFAC6DC22}|Assignment1.csproj|solutionrelative:10_WizardControl.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "16_CustomValidator.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\16_CustomValidator.aspx.cs",
+              "RelativeDocumentMoniker": "16_CustomValidator.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\16_CustomValidator.aspx.cs",
+              "RelativeToolTip": "16_CustomValidator.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T05:08:05.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "16_CustomValidator.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\16_CustomValidator.aspx",
+              "RelativeDocumentMoniker": "16_CustomValidator.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\16_CustomValidator.aspx",
+              "RelativeToolTip": "16_CustomValidator.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-25T04:58:57.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "17_ValidationSummary.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\17_ValidationSummary.aspx",
+              "RelativeDocumentMoniker": "17_ValidationSummary.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\17_ValidationSummary.aspx",
+              "RelativeToolTip": "17_ValidationSummary.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-25T04:58:49.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "18_StudentRegistrationForm.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\18_StudentRegistrationForm.aspx",
+              "RelativeDocumentMoniker": "18_StudentRegistrationForm.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\18_StudentRegistrationForm.aspx",
+              "RelativeToolTip": "18_StudentRegistrationForm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-25T04:58:34.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "5_RadioButton.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\5_RadioButton.aspx.cs",
+              "RelativeDocumentMoniker": "5_RadioButton.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\5_RadioButton.aspx.cs",
+              "RelativeToolTip": "5_RadioButton.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T06:11:05.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "5_RadioButton.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\5_RadioButton.aspx",
+              "RelativeDocumentMoniker": "5_RadioButton.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\5_RadioButton.aspx",
+              "RelativeToolTip": "5_RadioButton.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-12T06:10:59.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "4_CheckBoxAndCheckBoxList.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\4_CheckBoxAndCheckBoxList.aspx.cs",
+              "RelativeDocumentMoniker": "4_CheckBoxAndCheckBoxList.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\4_CheckBoxAndCheckBoxList.aspx.cs",
+              "RelativeToolTip": "4_CheckBoxAndCheckBoxList.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T05:59:02.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "4_CheckBoxAndCheckBoxList.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\4_CheckBoxAndCheckBoxList.aspx",
+              "RelativeDocumentMoniker": "4_CheckBoxAndCheckBoxList.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\4_CheckBoxAndCheckBoxList.aspx",
+              "RelativeToolTip": "4_CheckBoxAndCheckBoxList.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-12T05:58:53.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "13_RangeValidator.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\13_RangeValidator.aspx.cs",
+              "RelativeDocumentMoniker": "13_RangeValidator.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\13_RangeValidator.aspx.cs",
+              "RelativeToolTip": "13_RangeValidator.aspx.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBMAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T05:12:28.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "13_RangeValidator.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\13_RangeValidator.aspx",
+              "RelativeDocumentMoniker": "13_RangeValidator.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\13_RangeValidator.aspx",
+              "RelativeToolTip": "13_RangeValidator.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-12T05:12:20.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "12_RequiredFieldValidator.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\12_RequiredFieldValidator.aspx.cs",
+              "RelativeDocumentMoniker": "12_RequiredFieldValidator.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\12_RequiredFieldValidator.aspx.cs",
+              "RelativeToolTip": "12_RequiredFieldValidator.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T04:43:41.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "12_RequiredFieldValidator.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\12_RequiredFieldValidator.aspx",
+              "RelativeDocumentMoniker": "12_RequiredFieldValidator.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\12_RequiredFieldValidator.aspx",
+              "RelativeToolTip": "12_RequiredFieldValidator.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-12T04:41:28.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "11_ImageMapControl.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\11_ImageMapControl.aspx",
+              "RelativeDocumentMoniker": "11_ImageMapControl.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\11_ImageMapControl.aspx",
+              "RelativeToolTip": "11_ImageMapControl.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-07T05:11:12.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "10_WizardControl.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\10_WizardControl.aspx.cs",
+              "RelativeDocumentMoniker": "10_WizardControl.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\10_WizardControl.aspx.cs",
+              "RelativeToolTip": "10_WizardControl.aspx.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvx4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T03:50:36.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "10_WizardControl.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\10_WizardControl.aspx",
+              "RelativeDocumentMoniker": "10_WizardControl.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\Assignment1\\10_WizardControl.aspx",
+              "RelativeToolTip": "10_WizardControl.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-06T13:16:08.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

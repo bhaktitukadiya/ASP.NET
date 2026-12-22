@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|d:\\bca\\sem-5\\asp.net\\practical\\unit1\\assignment1\\dropdownookie\\setcookiecolor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:setcookiecolor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|d:\\bca\\sem-5\\asp.net\\practical\\unit1\\assignment1\\dropdownookie\\setcookiecolor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:setcookiecolor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\colorcookie.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:colorcookie.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\colorcookie.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:colorcookie.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\cookieexample.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:cookieexample.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|d:\\bca\\sem-5\\asp.net\\practical\\unit1\\assignment1\\dropdownookie\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\user.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:user.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\user.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:user.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\dropdowncountry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E082BB-D585-4CE6-A891-049EB5421F11}|DropDownookie.csproj|solutionrelative:dropdowncountry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SetCookieCOlor.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\SetCookieCOlor.aspx.cs",
+              "RelativeDocumentMoniker": "SetCookieCOlor.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\SetCookieCOlor.aspx.cs",
+              "RelativeToolTip": "SetCookieCOlor.aspx.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwB8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T13:29:29.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SetCookieCOlor.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\SetCookieCOlor.aspx",
+              "RelativeDocumentMoniker": "SetCookieCOlor.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\SetCookieCOlor.aspx",
+              "RelativeToolTip": "SetCookieCOlor.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-10-09T13:27:47.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\User.aspx.cs",
+              "RelativeDocumentMoniker": "User.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\User.aspx.cs",
+              "RelativeToolTip": "User.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAawBMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:01:08.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\User.aspx",
+              "RelativeDocumentMoniker": "User.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\User.aspx",
+              "RelativeToolTip": "User.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-10-07T16:00:35.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admin.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\Admin.aspx.cs",
+              "RelativeDocumentMoniker": "Admin.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\Admin.aspx.cs",
+              "RelativeToolTip": "Admin.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:24:37.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\Admin.aspx",
+              "RelativeDocumentMoniker": "Admin.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\Admin.aspx",
+              "RelativeToolTip": "Admin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-10-07T13:23:46.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\login.aspx.cs",
+              "RelativeDocumentMoniker": "login.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\login.aspx.cs",
+              "RelativeToolTip": "login.aspx.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T04:56:08.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\login.aspx",
+              "RelativeDocumentMoniker": "login.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\login.aspx",
+              "RelativeToolTip": "login.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-10-07T04:52:45.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CookieExample.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\CookieExample.aspx",
+              "RelativeDocumentMoniker": "CookieExample.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\CookieExample.aspx",
+              "RelativeToolTip": "CookieExample.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-10-07T04:49:10.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DropDownCountry.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\DropDownCountry.aspx.cs",
+              "RelativeDocumentMoniker": "DropDownCountry.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\DropDownCountry.aspx.cs",
+              "RelativeToolTip": "DropDownCountry.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T18:56:04.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ColorCookie.aspx.cs",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\ColorCookie.aspx.cs",
+              "RelativeDocumentMoniker": "ColorCookie.aspx.cs",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\ColorCookie.aspx.cs",
+              "RelativeToolTip": "ColorCookie.aspx.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T18:28:59.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ColorCookie.aspx",
+              "DocumentMoniker": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\ColorCookie.aspx",
+              "RelativeDocumentMoniker": "ColorCookie.aspx",
+              "ToolTip": "D:\\BCA\\Sem-5\\ASP.NET\\Practical\\Unit1\\Assignment1\\DropDownookie\\ColorCookie.aspx",
+              "RelativeToolTip": "ColorCookie.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-21T18:16:09.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

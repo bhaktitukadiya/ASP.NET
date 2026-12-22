@@ -1,0 +1,1 @@
+namespace CMCQQuiz { public partial class Home { protected global::System.Web.UI.WebControls.Content Content1; } }

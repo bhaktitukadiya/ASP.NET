@@ -1,0 +1,1 @@
+DBCC CHECKIDENT ('Student', RESEED, 0);
